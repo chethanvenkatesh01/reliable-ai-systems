@@ -15,3 +15,4 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - run: python -m unittest -v
       - run: python -c "import delivery,json; assert delivery.run() == json.load(open('results.json'))"
+      - run: python -c "import concurrent_delivery as c,json; assert c.run(semantic=True) == json.load(open('concurrent_semantic.json'))"
