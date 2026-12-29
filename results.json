@@ -1,0 +1,303 @@
+{
+  "trials": 12,
+  "amount": 11,
+  "rows": [
+    {
+      "variant": "atomic",
+      "fault": "none",
+      "first_exit": 0,
+      "after_first": {
+        "counter": 11,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "after_replay": {
+        "counter": 11,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "replay_status": "duplicate",
+      "invariant_holds": true
+    },
+    {
+      "variant": "atomic",
+      "fault": "after_first_write",
+      "first_exit": 97,
+      "after_first": {
+        "counter": 0,
+        "events": []
+      },
+      "after_replay": {
+        "counter": 11,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "replay_status": "applied",
+      "invariant_holds": true
+    },
+    {
+      "variant": "atomic",
+      "fault": "after_second_write",
+      "first_exit": 97,
+      "after_first": {
+        "counter": 0,
+        "events": []
+      },
+      "after_replay": {
+        "counter": 11,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "replay_status": "applied",
+      "invariant_holds": true
+    },
+    {
+      "variant": "atomic",
+      "fault": "after_commit",
+      "first_exit": 97,
+      "after_first": {
+        "counter": 11,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "after_replay": {
+        "counter": 11,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "replay_status": "duplicate",
+      "invariant_holds": true
+    },
+    {
+      "variant": "marker_first",
+      "fault": "none",
+      "first_exit": 0,
+      "after_first": {
+        "counter": 11,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "after_replay": {
+        "counter": 11,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "replay_status": "duplicate",
+      "invariant_holds": true
+    },
+    {
+      "variant": "marker_first",
+      "fault": "after_first_write",
+      "first_exit": 97,
+      "after_first": {
+        "counter": 0,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "after_replay": {
+        "counter": 0,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "replay_status": "duplicate",
+      "invariant_holds": false
+    },
+    {
+      "variant": "marker_first",
+      "fault": "after_second_write",
+      "first_exit": 97,
+      "after_first": {
+        "counter": 0,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "after_replay": {
+        "counter": 0,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "replay_status": "duplicate",
+      "invariant_holds": false
+    },
+    {
+      "variant": "marker_first",
+      "fault": "after_commit",
+      "first_exit": 97,
+      "after_first": {
+        "counter": 11,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "after_replay": {
+        "counter": 11,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "replay_status": "duplicate",
+      "invariant_holds": true
+    },
+    {
+      "variant": "effect_first",
+      "fault": "none",
+      "first_exit": 0,
+      "after_first": {
+        "counter": 11,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "after_replay": {
+        "counter": 11,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "replay_status": "duplicate",
+      "invariant_holds": true
+    },
+    {
+      "variant": "effect_first",
+      "fault": "after_first_write",
+      "first_exit": 97,
+      "after_first": {
+        "counter": 11,
+        "events": []
+      },
+      "after_replay": {
+        "counter": 22,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "replay_status": "applied",
+      "invariant_holds": false
+    },
+    {
+      "variant": "effect_first",
+      "fault": "after_second_write",
+      "first_exit": 97,
+      "after_first": {
+        "counter": 11,
+        "events": []
+      },
+      "after_replay": {
+        "counter": 22,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "replay_status": "applied",
+      "invariant_holds": false
+    },
+    {
+      "variant": "effect_first",
+      "fault": "after_commit",
+      "first_exit": 97,
+      "after_first": {
+        "counter": 11,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "after_replay": {
+        "counter": 11,
+        "events": [
+          [
+            "evt-1",
+            11
+          ]
+        ]
+      },
+      "replay_status": "duplicate",
+      "invariant_holds": true
+    }
+  ],
+  "summary": [
+    {
+      "variant": "atomic",
+      "trials": 4,
+      "invariant_passes": 4
+    },
+    {
+      "variant": "marker_first",
+      "trials": 4,
+      "invariant_passes": 2
+    },
+    {
+      "variant": "effect_first",
+      "trials": 4,
+      "invariant_passes": 2
+    }
+  ]
+}
